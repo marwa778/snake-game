@@ -1,0 +1,11 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Gradle build directory
+/build/
+
+# IntelliJ IDEA specific files
+*.iml
+.idea/
+out/
+.gradle/
